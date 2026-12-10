@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="loginpage.css">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-straight/css/uicons-solid-straight.css">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/4.0.0/uicons-thin-rounded/css/uicons-thin-rounded.css">
+</head>
+<body>
+    <header>
+        <nav class="logo word">Digital Diary: A Begining of Memories</nav>
+        <div id="line"> </div>
+        <nav class="nav">
+            <ul>
+                <a href="home.html"><li>Home</li></a>
+                <li>Contact Us</li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="line"></div>
+
+    <main id="login">
+        <div id="wel">     
+            <div class="span">
+                <div class="lines" style="width: 30%;"></div>
+                <div>Your Personal Diary</div>
+                <div class="lines" style="width: 30%;"></div>
+            </div>
+            Welcome Back
+            <span style="font-size: 15px; color: antiquewhite;">Every memory deserves a place</span>
+        </div>
+        <div class="box">
+            <div id="head">
+                <div class="lines"></div>
+                <i class="fi fi-tr-login-lock"></i>Login and Continue
+                <div class="lines"></div>
+            </div>
+            <div class="content">
+                <div id="non-r">
+                    <div class="place">
+                        <input type="text" id="user" placeholder="Username" required>
+                        <i class="fi fi-ss-user"></i>
+                    </div>
+                    <div class="place">
+                        <input type="password" id="pass" placeholder="Password" required>
+                        <i class="fi fi-sr-access-control"></i>
+                    </div>
+                    <div class="place" style="width: 40%;">
+                        <input type="password" id="otp" placeholder="One-Time Password" maxlength="6" required>
+                        <i class="fi fi-sr-otp"></i>
+                    </div>
+                    <div id="for">Forget Password? Click Here</div>
+                    <div id="log-btn">Login</div>
+                </div>
+
+                <div id="sep"></div>
+
+                <div id="register">
+                    Don't have an Account?
+                    Create one
+                    Register
+                </div>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

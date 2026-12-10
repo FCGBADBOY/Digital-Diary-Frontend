@@ -1,0 +1,387 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+
+html, body {
+  max-width: 100%;
+  overflow-x: clip; /* Fallback: overflow-x: hidden; */
+}
+
+header{
+    width: 100%;
+    height: 3.3vh;
+    background-color: antiquewhite;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position:sticky;
+}
+
+li{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    margin: 0 5px;
+    cursor: pointer;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    justify-content:end;
+    padding-right: 6px;
+}
+
+body{
+    background: #241A17;
+}
+
+#join{
+    cursor: pointer;
+    border: orange;
+    background:rgb(185, 124, 106);
+    padding: 3px 5px;
+    border-radius: 9px;
+    color: aliceblue;
+}
+
+.logo{
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 25px;
+    color: rgb(153, 91, 72);
+}
+
+.nav{
+    width:40%;
+}
+
+#line{
+    width: 2px;
+    height: 25px;
+    background-color: #924545;
+}
+
+.line{
+    background-color: aliceblue;
+    margin-top: 1px;
+    width:100%;
+    height:3px;
+}
+
+.log{
+    width: 525px;
+    border-radius: 100px;
+    border: 5px solid #42312F;
+}
+
+.img{
+    height: 450px;
+    width: 850px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+main{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.hero{
+    margin: 30px 100px;
+    color: white;
+    width: 950px;
+    display: flex;
+    font-size: 35px;
+    justify-content: center;
+}
+
+.word{
+    color: rgb(185, 124, 106);
+}
+
+.side{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sub-main{
+    color: bisque;
+    font-size: 15px;
+    width: 685px;
+}
+
+#intro{
+    height:80vh;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.topic-line{
+    height: 2px;
+    width: 95%;
+    background-color: aliceblue;
+}
+
+.vertical-lines{
+    height: 265px;
+    width: 2px;
+    background-color: aliceblue;
+    margin: 0px 10px;
+}
+
+.blah{
+    margin: 30px 0px;
+    width:100%;
+    height: 30vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+p{
+    font-size: 15px;
+    color: rgb(193, 197, 201);
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+}
+
+#enter{
+    font-size: 30px;
+    color: aliceblue;
+    margin: 50px 0px;
+    width: fit-content;
+    height: fit-content;
+    font-family: "Lobster";
+    font-weight: 400;
+    font-style: normal;
+    isolation: isolate;
+}
+
+.now{
+    height: fit-content;
+    width:fit-content;
+    border: none;
+    background-color: antiquewhite;
+    border-radius: 25px;
+    padding: 3px 10px;
+    font-weight: 600;
+    color: #4d3128;
+    cursor: pointer;
+    text-decoration: underline;
+    font-style:inherit;
+    position: relative;
+}
+
+.now::after, .now::before{
+    --angle: 0deg;
+    content:"";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: conic-gradient(from var(--angle), transparent 1%, #C6A15B);
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    z-index: -1;
+    padding: 4px;
+    border-radius: 25px;
+    animation: spin 3s linear infinite;
+    pointer-events: none;
+}
+
+.now::before{
+    filter: blur(0.5rem);
+    z-index: -1;
+}
+
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+@keyframes spin {
+    to{
+        --angle: 360deg;
+    }
+}
+
+
+p > img{
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.blah-blah{
+    height: 3vh;
+}
+
+#full-line{
+    width: 100%;
+    height:5px;
+    background-color: whitesmoke;
+}
+
+footer{
+    width:100%;
+    display: flex;
+    background-color:rgb(30 27 23);;
+    height: 10vh;
+}
+
+.footer{
+    margin:50px 0px;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    color: wheat;
+}
+
+.foot{
+    width: 10%;
+    color:whitesmoke;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: first baseline;
+    text-decoration: underline;
+    padding: 5px 7px;
+}
+
+.now:hover{
+    transform: scale(1.1);
+    transition: ease-out 0.3s;
+    z-index: 0;
+    background-color: #C6A15B;
+}
+
+#join:hover{
+    padding-bottom: 5px;
+    transform: scale(1.07);
+    transition: ease-in-out 0.1s;
+}
+
+.logo:hover{
+    color: #241A17;
+    transition: ease-in 0.1s;
+}
+
+@media (max-width: 600px){
+    .logo {
+    width: 40%;
+    font-size: 12px;
+    margin: 0px 5px;
+
+}
+
+    .nav {
+    width: 60%;
+}
+
+    #line {
+        height: 25px;
+        margin: 0px 5px;
+}
+
+    li {
+    font-size: 12px;
+}
+
+    #join {
+        font-size: 10px;
+        padding: 2px 3px;
+        margin: 3px 0px;
+    
+}
+
+    ul:second-child{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    header{
+        height: 5.3vh;
+    }
+
+    #intro {
+    height: 70vh;
+    width: 100%;
+}
+
+    .log {
+    width: 300px;
+    margin-top: 50px;
+}
+    main {
+        flex-direction: column;
+    }
+
+    .hero{
+            font-size: 20px;
+            margin: 10px 0px;
+    }
+    #enter{
+        margin-top: 20px;
+        margin-bottom: 40px;
+    }
+
+    .sub-main{
+        width: 44%;
+        font-size: 9px;
+        margin-left: 5px;
+        
+    }
+
+}
+
+.dynamic{
+    position: relative;
+}
+
+.dynamic::after{
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    left:0;
+    background-color: #241A17;
+    border-left: 2px solid aliceblue;
+    animation: typing 10s steps(48) infinite;
+}
+
+@keyframes typing {
+    0%{
+        left:0;
+    }
+    45%{
+        left: 100%;
+    }
+    55%{
+        left: 100%;
+    }
+    95% {
+        left: 0;
+    }
+    100%{
+        left: 0;
+    }
+}
