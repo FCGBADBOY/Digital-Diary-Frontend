@@ -346,13 +346,13 @@ footer{
     }
 
     .sub-main{
-        width: 100vw;
+        width: fit-content;
         font-size: 7px;
         
     }
 
     .dynamic{
-        width: 98vw;
+        width: fit-content;
         font-size: 16px;
         padding-left: 10px;
     }
