@@ -121,7 +121,7 @@ main{
 }
 
 #intro{
-    height:80vh;
+    height:60vh;
 }
 
 body{
@@ -323,7 +323,7 @@ footer{
     }
 
     #intro {
-    height: 70vh;
+    height: auto;
     width: 100%;
 }
 
@@ -340,15 +340,93 @@ footer{
             margin: 10px 0px;
     }
     #enter{
-        margin-top: 20px;
-        margin-bottom: 40px;
+        margin:5px 0px;
+
+        font-size: 20px;
     }
 
     .sub-main{
-        width: 44%;
-        font-size: 9px;
-        margin-left: 5px;
+        width: 100vw;
+        font-size: 7px;
         
+    }
+
+    .dynamic{
+        width: 98vw;
+        font-size: 16px;
+        padding-left: 10px;
+    }
+
+    .word{
+        margin: 0px;
+        margin-left: 0px;
+    }
+
+    .blah{
+        display: flex;
+        position: relative;
+        top: 20px;
+        flex-direction: row;
+        align-items: center;
+        height: 62vh;
+        overflow-x: scroll;
+        scrollbar-width: 5px;
+        overflow-y: hidden;
+        width: 95vw;
+        justify-content: flex-start;
+        align-items: center;
+        display: flex;
+    }
+
+    .vertical-lines{
+        width: 2px;
+        height: 80vw;
+        flex-shrink: 0;
+    }
+
+    .topic-line {
+        position: relative;
+        top: 30px;
+    }
+
+    .blah > :nth-child(2 of .topic-line){
+        top:-50px;
+    }
+
+    .img{
+        height: 50vh;
+        width: 100vw;
+        margin-bottom: 20px;
+    }
+
+    .side{
+        height: 13vh;
+        width: 100vw;
+    }
+
+    p{
+        width: 85vw;
+        flex-shrink: 0;
+    }
+
+    .footer{
+        width: 80vw;
+        font-size: 15px;
+        margin: 0px;
+    }
+
+    .footer span {
+        font-size: 25px !important;
+        margin: 0 5px !important;
+    }
+
+    .foot{
+        width: 20vw;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        text-align: center;
+        margin-right: 10px;
     }
 
 }
